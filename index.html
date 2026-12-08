@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Makeup Art – Ladies Beauty Parlor, Ramnagri, Patna</title>
+<meta name="description" content="Makeup Art is a ladies beauty parlor in Ramnagri, Patna. Bridal and party makeup, skin and hair care, and makeup artist training.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💄</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;1,400&family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--plum:#3b1630;--wine:#7a2048;--rose:#d98aa0;--blush:#fbeef0;--gold:#b8893a;--ink:#2a1a25;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:'Mulish',system-ui,sans-serif;color:var(--ink);background:var(--blush);line-height:1.65}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:600;line-height:1.15}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);color:var(--plum);margin-bottom:12px}
+.lead{max-width:60ch;margin-bottom:36px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+/* header */
+header{position:sticky;top:0;z-index:10;background:var(--plum);color:var(--white)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:62px}
+.brand{font-family:'Fraunces',serif;font-size:1.35rem;text-decoration:none;font-weight:600}
+nav ul{display:flex;gap:22px;list-style:none}
+nav a{text-decoration:none;font-weight:600;font-size:.95rem;padding:6px 0;border-bottom:2px solid transparent}
+nav a:hover{border-color:var(--rose)}
+#menuBtn{display:none;background:none;border:1px solid var(--rose);color:var(--white);padding:6px 12px;border-radius:6px;font:inherit;cursor:pointer}
+
+/* hero */
+.hero{background:var(--plum);color:var(--white);padding:80px 0 90px}
+.hero .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(2.4rem,6vw,4rem);margin-bottom:18px}
+.hero h1 em{color:var(--rose)}
+.hero p{max-width:46ch;margin-bottom:28px;color:#f0dbe3}
+.btn{display:inline-block;padding:13px 26px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--rose);background:var(--rose);color:var(--plum);cursor:pointer;font-family:inherit;font-size:1rem}
+.btn:hover{background:var(--white);border-color:var(--white)}
+.btn.ghost{background:transparent;color:var(--white);margin-left:10px}
+.btn.ghost:hover{background:var(--white);color:var(--plum)}
+/* palette: the memorable element */
+.palette{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;background:#2a0f23;padding:22px;border-radius:22px;border:2px solid var(--gold)}
+.pan{aspect-ratio:1;border-radius:50%;box-shadow:inset 0 -8px 14px rgba(0,0,0,.25),inset 0 6px 10px rgba(255,255,255,.25);transition:transform .2s}
+.pan:hover{transform:scale(1.07)}
+
+/* about */
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.facts{background:var(--white);border-left:5px solid var(--gold);padding:24px;border-radius:0 12px 12px 0}
+.facts li{margin:8px 0 8px 18px}
+
+/* services */
+.services{background:var(--white)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.card{background:var(--blush);padding:24px;border-radius:14px;border-top:4px solid var(--wine)}
+.card h3{font-size:1.25rem;color:var(--wine);margin-bottom:6px}
+.card p{font-size:.95rem}
+
+/* course */
+.course{background:var(--wine);color:var(--white)}
+.course h2{color:var(--white)}
+.course .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+.course ul{list-style:none}
+.course li{padding:10px 0;border-bottom:1px solid rgba(255,255,255,.25)}
+.course li::before{content:"✓ ";color:var(--rose);font-weight:700}
+
+/* gallery */
+.shades{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.shade{height:150px;border-radius:14px;display:flex;align-items:flex-end;padding:12px;color:var(--white);font-weight:700;text-shadow:0 1px 4px rgba(0,0,0,.5)}
+.ph,.deco{aspect-ratio:3/4;border-radius:14px;overflow:hidden;margin:0;display:flex;align-items:center;justify-content:center}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.note{font-size:.9rem;margin-top:14px;color:#6b4a5c}
+
+/* testimonials */
+.quotes{background:var(--white)}
+blockquote{background:var(--blush);padding:22px;border-radius:14px;font-family:'Fraunces',serif;font-style:italic}
+blockquote cite{display:block;margin-top:10px;font:600 .9rem 'Mulish',sans-serif;font-style:normal;color:var(--wine)}
+
+/* contact */
+.contact .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:40px}
+.contact address{font-style:normal;margin-bottom:16px}
+form{background:var(--white);padding:26px;border-radius:14px;display:grid;gap:14px}
+label{font-weight:700;font-size:.9rem;display:grid;gap:5px}
+input,select,textarea{font:inherit;padding:11px;border:1.5px solid #d9bfca;border-radius:8px;background:#fff;width:100%}
+textarea{min-height:100px;resize:vertical}
+#msg{font-weight:600;color:var(--wine)}
+footer{background:var(--plum);color:#e8cdd8;text-align:center;padding:26px 20px;font-size:.9rem}
+
+@media(max-width:800px){
+ #menuBtn{display:block}
+ nav{position:absolute;top:62px;left:0;right:0;background:var(--plum);display:none;padding:10px 20px 20px}
+ nav.open{display:block}
+ nav ul{flex-direction:column;gap:14px}
+ .hero .wrap,.about .wrap,.course .wrap,.contact .wrap{grid-template-columns:1fr}
+ .btn.ghost{margin:10px 0 0}
+ section{padding:52px 0}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#home">Makeup Art</a>
+  <button id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+   <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#course">Learn Makeup</a></li>
+    <li><a href="#gallery">Looks</a></li>
+    <li><a href="#contact">Contact</a></li>
+   </ul>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <div class="wrap">
+  <div>
+   <h1>Your look, <em>crafted</em> with care.</h1>
+   <p>A ladies beauty parlor in Ramnagri, Patna. Bridal and party makeup, skin and hair care, and classes for women who want to become makeup artists.</p>
+   <a class="btn" href="#contact">Book an appointment</a>
+   <a class="btn ghost" href="#course">Learn makeup</a>
+  </div>
+  <div class="palette" aria-hidden="true">
+   <div class="pan" style="background:#c2185b"></div><div class="pan" style="background:#e57373"></div><div class="pan" style="background:#f4b6a6"></div>
+   <div class="pan" style="background:#8e2a3f"></div><div class="pan" style="background:#d4a05a"></div><div class="pan" style="background:#6a1b4d"></div>
+   <div class="pan" style="background:#f2c6d0"></div><div class="pan" style="background:#a64b2a"></div><div class="pan" style="background:#e8a0bf"></div>
+  </div>
+ </div>
+</section>
+
+<section class="about" id="about">
+ <div class="wrap">
+  <div>
+   <h2>About Makeup Art</h2>
+   <p>Makeup Art is a ladies-only beauty parlor in Ramnagri, Patna. We look after your skin, hair and makeup for everyday, festivals and weddings.</p>
+   <p style="margin-top:12px">We also train women who want to build a career as makeup artists, with hands-on practice from the first class.</p>
+  </div>
+  <div class="facts">
+   <h3>Visit us</h3>
+   <ul>
+    <li>Ladies only</li>
+    <li>Beside Sapna Apartment, Ramnagri, Patna</li>
+    <li>All beauty services under one roof</li>
+    <li>Makeup artist course available</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section class="services" id="services">
+ <div class="wrap">
+  <h2>Our services</h2>
+  <p class="lead">Call or message us for the full list and current prices.</p>
+  <div class="grid">
+   <div class="card"><h3>Bridal makeup</h3><p>Complete wedding-day makeup, hair and draping.</p></div>
+   <div class="card"><h3>Party makeup</h3><p>Makeup for engagements, receptions and festivals.</p></div>
+   <div class="card"><h3>Facial and skin care</h3><p>Facials, cleanup and glow treatments for your skin type.</p></div>
+   <div class="card"><h3>Hair care and styling</h3><p>Haircuts, styling, hair spa and colour.</p></div>
+   <div class="card"><h3>Hands and feet</h3><p>Manicure, pedicure and nail care.</p></div>
+   <div class="card"><h3>Waxing and threading</h3><p>Clean, gentle hair removal.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="course" id="course">
+ <div class="wrap">
+  <div>
+   <h2>Become a makeup artist</h2>
+   <p>Learn from a working artist, practice on real clients and start earning from your skill.</p>
+   <p style="margin-top:20px"><a class="btn" href="#contact">Ask about the course</a></p>
+  </div>
+  <ul>
+   <li>Skin prep and tools</li>
+   <li>Party and bridal makeup</li>
+   <li>Hair styling basics</li>
+   <li>Hands-on practice in every class</li>
+  </ul>
+ </div>
+</section>
+
+<section id="gallery">
+ <div class="wrap">
+  <h2>Looks we create</h2>
+  <p class="lead">Bridal and party makeup by Makeup Art.</p>
+  <div class="shades">
+   <figure class="ph"><img src="bridal-1.jpeg" alt="Bride with red lehenga, gold jewellery and soft glam makeup" loading="lazy"></figure>
+   <figure class="ph"><img src="party-makeup.jpeg" alt="Makeup being applied with a brush for a party look" loading="lazy"></figure>
+   <figure class="ph"><img src="bridal-2.jpeg" alt="Bride in orange-red lehenga and silver jewellery" loading="lazy" style="object-position:20% 60%"></figure>
+  </div>
+ </div>
+</section>
+
+<section class="quotes">
+ <div class="wrap">
+  <h2>What clients say</h2>
+  <div class="grid" style="margin-top:20px">
+   <blockquote>Amazing experience! The staff is very polite and friendly. The service was excellent, and the salon is clean and well-maintained. Highly recommended!<cite>Nishtha</cite></blockquote>
+   <blockquote>Very good beauty parlour with affordable prices. I loved the service and the overall experience. The staff is professional and makes you feel comfortable. Will definitely visit again!<cite>Kusum</cite></blockquote>
+  </div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="wrap">
+  <div>
+   <h2>Book or ask a question</h2>
+   <address>
+    <strong>Makeup Art</strong><br>
+    Beside Sapna Apartment, Ramnagri,<br>Patna, Bihar<br><br>
+    Phone: <a href="tel:+918102103688" id="phoneLink">+91 81021 03688</a>
+   </address>
+   <p>Fill the form and it opens WhatsApp with your message ready to send.</p>
+  </div>
+  <form id="form" novalidate>
+   <label>Your name<input id="name" required autocomplete="name"></label>
+   <label>Phone number<input id="phone" type="tel" required autocomplete="tel"></label>
+   <label>I am interested in
+    <select id="topic">
+     <option>Bridal makeup</option><option>Party makeup</option><option>Facial and skin care</option>
+     <option>Hair care</option><option>Makeup artist course</option><option>Other</option>
+    </select>
+   </label>
+   <label>Message<textarea id="text"></textarea></label>
+   <button class="btn" type="submit">Send on WhatsApp</button>
+   <p id="msg" role="status"></p>
+  </form>
+ </div>
+</section>
+</main>
+
+
+<script>
+// Replace with the owner's real WhatsApp number: country code + number, no + or spaces
+const WHATSAPP = "918102103688";
+
+const btn = document.getElementById('menuBtn'), nav = document.getElementById('nav');
+btn.addEventListener('click', () => {
+  const open = nav.classList.toggle('open');
+  btn.setAttribute('aria-expanded', open);
+});
+nav.addEventListener('click', e => { if (e.target.tagName === 'A') { nav.classList.remove('open'); btn.setAttribute('aria-expanded', false); } });
+
+document.getElementById('form').addEventListener('submit', e => {
+  e.preventDefault();
+  const name = document.getElementById('name').value.trim();
+  const phone = document.getElementById('phone').value.trim();
+  const msg = document.getElementById('msg');
+  if (!name || phone.replace(/\D/g, '').length < 10) {
+    msg.textContent = 'Please enter your name and a 10-digit phone number.';
+    return;
+  }
+  const text = `Hello Makeup Art, I am ${name} (${phone}). I am interested in: ${document.getElementById('topic').value}. ${document.getElementById('text').value.trim()}`;
+  msg.textContent = 'Opening WhatsApp...';
+  window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`, '_blank');
+});
+</script>
+</body>
+</html>
